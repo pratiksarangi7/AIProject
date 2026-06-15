@@ -1,0 +1,7 @@
+2026-06-15 12:47:08,001 | INFO     | Starting client requirement analysis pipeline.
+2026-06-15 12:47:08,001 | INFO     | Successfully read requirement file: client_requirements.txt
+2026-06-15 12:47:08,368 | INFO     | AFC is enabled with max remote calls: 10.
+2026-06-15 12:47:22,789 | INFO     | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-15 12:47:22,798 | INFO     | Successfully received analysis from Gemini API.
+2026-06-15 12:47:26,795 | INFO     | Email successfully sent to sarangipratik7@gmail.com
+2026-06-15 12:47:26,796 | INFO     | Pipeline completed successfully.

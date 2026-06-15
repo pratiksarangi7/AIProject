@@ -1,0 +1,23 @@
+Subject: Project Idea: QuickFix Mechanic App - Need an estimate ASAP!
+
+Hey team,
+
+Hope you're doing well. I had an idea over the weekend for a new business and want to get a rough quote on what it would take to build. I want to call it "QuickFix." 
+
+Basically, it's like Uber but for roadside mechanics. Picture this: you're driving down the highway, your car starts smoking or you get a flat tire, and you're stranded. Instead of waiting 2 hours for a tow truck, you open my app, hit a button, and the nearest available mechanic drives out to fix your car right there on the spot.
+
+Here is what I think it needs to do:
+- Drivers need to be able to sign up and see a map of where they are.
+- Mechanics also need an account, and they should be able to toggle whether they are "on duty" or "off duty."
+- If a driver clicks "Help," the app should find a mechanic nearby and ping them. If the mechanic accepts, the driver should see them moving toward them on the map in real-time.
+- Payments need to happen inside the app. Mechanics should get paid automatically after the fix, but I need to take a 15% cut of every transaction.
+- We need a rating system so people don't get sketchy mechanics. Like 1 to 5 stars.
+- It needs to be super fast. If the map lags, people will get frustrated and close the app.
+- Oh, and I also want a dashboard for myself where I can see how many total fixes happened today and how much money we made in commission.
+
+I don't know much about technology, but I want this to launch on both iPhones and Android phones by next month if possible. We have a marketing event on the 15th of next month and really want a working version to show investors. 
+
+Let me know what else you need from me to give me a price and timeline!
+
+Cheers,
+Vikram
